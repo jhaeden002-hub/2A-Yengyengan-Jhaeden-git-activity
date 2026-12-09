@@ -1,0 +1,42 @@
+body{
+    background-color: rgb(91, 140, 112);
+    width: 70%;
+}
+h1
+{
+color: rgba(77, 10, 10, 0.874);
+font-weight: bold;
+}
+
+h2 {
+    color:rgb(32, 54, 28);
+    font-size: large;
+}
+li {
+    color: rgb(3, 10, 8);
+    font-size: large;
+}
+
+table,
+th,
+td
+{
+    border: 1px solid black;
+    border-collapse: collapse ;
+}
+
+.author {
+    width: 120px;
+}
+
+.title{
+    width: 120px;
+}
+
+.genre{
+    width: 120px;
+}
+
+.reason{
+    width: 120px;
+}
